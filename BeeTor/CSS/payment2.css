@@ -1,0 +1,192 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("/image/Background-image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header {
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    margin: 0 100px 0 50px;
+}
+
+.logo-container {
+    padding-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.logo {
+    width: 180px;
+}
+
+#dropdown {
+    display: none;
+}
+
+#dropdown-icon {
+    margin-left: 25px;
+    font-size: 30px;
+    opacity: 50%;
+}
+
+.help {
+    display: flex;
+    padding: 15px;
+    width: 100%;
+    height: 70px;
+    align-items: center;
+    font-weight: 400;
+    border: 1px solid black;
+    background-color: white;
+    margin: 0px 40px 0 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px #575c5777;
+    opacity: 80%;
+    font-size: 25px;
+    color: rgb(0, 0, 0, 0.56);
+}
+
+.help input {
+    display: none;
+    border: none;
+    outline: none;
+    width: 95%;
+    font-size: 20px;
+    margin-left: 10px;
+    justify-content: left;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.help img{
+    width: 25px;
+    margin-right: 20px;
+    margin-left: 10px;
+}
+
+.profile {
+    display: flex;
+    width: 25%;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
+
+#user {
+    width: 30px;
+}
+
+.profile p{
+    padding-left: 10px;
+    font-size: 25px;
+}
+
+.profile b{
+    color: #FFC94A;
+}
+
+.payment-page {
+    display: flex;
+    flex-flow: column;
+    grid-template-rows: auto auto;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    padding: 10px;
+    margin: 20px 130px;
+    row-gap: 30px;
+    align-items: center;
+    width: 82%;
+}
+
+.payment{
+    width: 100%;
+    font-size: x-large;
+    opacity: 56%;
+}
+
+.payment-detail {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 100%;
+    background-color: #63BC76;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px 30px;
+    width: 50%;
+    color: white;
+    font-size: larger;
+}
+
+#payment-detail-p{
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    margin-bottom: 10px;
+}
+
+.devider1,.devider2,.devider3,.devider4{
+    height: 1px;
+    width: 100%;
+    background-color: white;
+    /* margin: 10px 0; */
+}
+
+.tutoring,.adminfee,.total,.paymentmethod {
+    display: grid;
+    grid-template-columns: 80% auto;  
+    align-items: center;  
+    padding: 30px 0;
+    width: 100%;
+}
+
+#price-tutor,#price-adminfee,#total-price,#dana2{
+    text-align: right;
+}
+
+.confirmed {
+    width: 15px;
+}
+
+.button {
+    display: flex;
+    padding: 10px;
+    column-gap: 20px;
+    justify-content: center;
+}
+
+.paymenconfirmed {
+    display: flex;
+    flex-flow: row;
+}
+
+#payment-confirmed,#check-schedule {
+    background-color: transparent;
+    padding: 12px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 4px #575c5777;
+    font-size: small;
+    border: none;
+}
+
+#payment-confirmed {
+    display: flex;
+    background-color: #E0EEFF;
+    align-items: center;
+    column-gap: 10px;
+}
+
+#check-schedule{
+    background-color: #FFD772;
+}
